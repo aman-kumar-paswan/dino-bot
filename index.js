@@ -19,7 +19,7 @@ bot.onText(/\/start/, (msg) => {
           { text: 'Join Telegram', url: 'https://t.me/YourTelegramChannel' }
         ],
         [
-          { text: 'Open Web App', web_app: { url: webAppUrl } }
+          { text: 'Play Game', web_app: { url: webAppUrl } }
         ]
       ]
     }
