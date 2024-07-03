@@ -1,6 +1,6 @@
 const TelegramBot = require('node-telegram-bot-api');
 
-const token = '7232229698:AAFh-JqE1KjuXJZdAWtZpHOnMKP7-RdO2Dk';  
+const token = '7131785762:AAG0XSlIO8HK8KzVhcnTeRYrGw5Vnqd1ddI';  
 const bot = new TelegramBot(token, { polling: true });
 
 bot.onText(/\/start/, (msg) => {
